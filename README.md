@@ -213,6 +213,7 @@ Resources are tailored as much as possible to the role of the detection engineer
  - [Hash Calculator](https://md5calc.com/hash) - Hash calculator and other tools.
  - [Diff Checker](https://www.diffchecker.com/) - Diff comparison.
  - [CSVJSON](https://csvjson.com/csv2json) - CSV to JSON converter and vice versa.
+ - [SQL IN Clause & Array Formatter](https://myonlinetext.top/tools/sql-in-clause-generator/) - Browser-local converter turning newline IOC, IP, hash, or ID lists into escaped SQL IN (...), JSON arrays, and Python lists; deduplicates locally with zero server upload.
  - [ChatGPT](https://chatgpt.com/) - Can be used to transform data.
 
 ### Blogs
