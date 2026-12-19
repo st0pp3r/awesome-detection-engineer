@@ -275,6 +275,7 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [LetsDefend Detection Engineering Path](https://letsdefend.io/detection-engineering)
 - [SANS SEC555: Detection Engineering and SIEM Analytics](https://www.sans.org/cyber-security-courses/detection-engineering-siem-analytics/)
 - [SANS SEC511: Cybersecurity Engineering: Advanced Threat Detection and Monitoring](https://www.sans.org/cyber-security-courses/cybersecurity-engineering-advanced-threat-detection-monitoring/)
+- [CTI Academy Intelligence to Detection](https://ctiacademy.io/learning-paths/intelligence-to-detection)
 
 ### Podcasts
 - [Detection Challenging Paradigms | SpecterOps](https://creators.spotify.com/pod/show/dcppodcast) - Discussing various topics on threat detection.
