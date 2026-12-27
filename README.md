@@ -216,6 +216,7 @@ Resources are tailored as much as possible to the role of the detection engineer
  - [Diff Checker](https://www.diffchecker.com/) - Diff comparison.
  - [CSVJSON](https://csvjson.com/csv2json) - CSV to JSON converter and vice versa.
  - [ChatGPT](https://chatgpt.com/) - Can be used to transform data.
+ - [Data Sanitizer](https://datasanitizer.app/app/) - Data Sanitizer swaps every IP, hostname, user, SID and API key for a consistent token.
 
 ### Blogs
 - [FalconForce Blog](https://falconforce.nl/blogs/)
