@@ -19,7 +19,7 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [Labs](#labs) - Labs for detection engineers.
 - [Data Manipulation Online Tools](#data-manipulation-online-tools) - Useful online tools for detection engineer's day-to-day.
 - [Blogs](#blogs) - Blogs that regularly release detection engineering-related content.
-- [Newsletters](#newsletters) - Newsletters with updates on detection engineering.
+- [Newsletters and Aggregators](#newsletters-and-aggregators) - Newsletters with updates on detection engineering.
 - [Good Reads](#good-reads) - Noteworthy blog posts related to detection engineering.
 - [Books](#books) - Books on detection engineering.
 - [Trainings](#trainings) - Available trainings focused on detection engineering.
@@ -35,7 +35,6 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [Elastic Security for Endpoint Rules](https://github.com/elastic/protections-artifacts/tree/main)- Elastic's Security for Endpoint detection rules.
 - [Splunk Rules](https://research.splunk.com/detections/) and [Splunk Rules GitHub Repository](https://github.com/splunk/security_content/tree/develop/detections) - Splunk's detection rules.
 - [Sentinel Detections](https://github.com/Azure/Azure-Sentinel/tree/master/Detections) and [Sentinel Solution Rules](https://github.com/Azure/Azure-Sentinel/tree/master/Solutions)- Collection of KQL detection queries for Sentinel.
-- [FortiSIEM Rules](https://help.fortinet.com/fsiem/Public_Resource_Access/7_2_2/rules/rule_descriptions.htm) - FortiSIEM's detection rules.
 - [LogPoint Rules](https://docs.logpoint.com/docs/alert-rules/en/latest/index.html) - LogPoint's alert rules.
 - [Datadog Detections](https://docs.datadoghq.com/security/default_rules/#all) - Collection of detection rules by Datadog.
 - [Wazuh Ruleset](https://github.com/wazuh/wazuh/tree/master/ruleset) - Wazuh ruleset repository.
@@ -67,6 +66,7 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [SnapAttack](https://snapattack.com/) - Collection of free and paid detection rules (requires registration).
 - [Clankerusecase](https://clankerusecase.com) - Open-source library of 7,800+ MITRE ATT&CK-mapped detections in Defender KQL, Sentinel KQL, Sigma, Splunk SPL, Datadog, Falcon & CloudWatch, generated from live threat-intel and schema-validated.
 - [LogTriage Detection Rules](https://logtriage.app/rules/) - Free Sigma rules, each validated against a real sample log (fires on malicious, silent on benign); mapped to log source + MITRE ATT&CK.
+- [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Detection rules and hunting queries for AI agent attack frameworks (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix and others) in KQL, Sigma, Suricata, Zeek and YARA.
 
 ### Detection Logic
 - [Active Directory Detection Logic | Picus](https://www.picussecurity.com/hubfs/Threat%20Readiness%20-%20Active%20Directory%20Ebook%20-%20Q123/Picus-The-Complete-Active-Directory-Security-Handbook.pdf) - Handbook with active directory attack descriptions and detection recommendations.
@@ -168,6 +168,9 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [GitHub Event IDs for Organization](https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/audit-log-events-for-your-organization)
 - [GitHub Event IDs for Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/audit-log-events-for-your-enterprise)
 - [GitHub Security Log Events](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/security-log-events)
+- [Nutanix Audit Logs](https://portal.nutanix.com/page/documents/details?targetId=Prism-Central-Alert-Reference-vpc_7_6:tro-logs-vm-audits-pc-r.html)
+- [Nutanix Log Files](https://portal.nutanix.com/page/documents/details?targetId=Prism-Central-Alert-Reference-vpc_7_6:tro-pcvm-logs-r.html)
+- [Gitlab Audit Event Types](https://docs.gitlab.com/user/compliance/audit_event_types/)
 
 ### Resources
 - [MITRE ATT&CK®](https://attack.mitre.org/) - MITRE ATT&CK knowledge base of adversary tactics and techniques.
@@ -205,11 +208,11 @@ Resources are tailored as much as possible to the role of the detection engineer
  - [JSON Formatter](https://jsonformatter.curiousconcept.com/#) - JSON Beautifier.
  - [JSONCrack](https://jsoncrack.com/editor) - JSON, YML, CSV, XML Editor.
  - [JSONing](https://jsoning.com/) - Multiple JSON tools.
+ - [Remove Duplicates Online](https://www.remove-duplicates-online.org/remove-duplicate-lines) - Browser-local exact-line deduplication for IOC, URL, domain, and log lists; does not normalize URLs.
  - [Grok Debugger](https://grokdebugger.com/) - Text manipulation (Remove duplicates, prefix, suffix, word count etc.).
  - [Text Mechanic](https://textmechanic.com/) - Text manipulation  (Remove duplicates, prefix, suffix, word count etc.).
  - [Text Fixer](https://www.textfixer.com/) - Text manipulation (Remove duplicates, prefix, suffix, word count etc.).
  - [Hash Calculator](https://md5calc.com/hash) - Hash calculator and other tools.
- - [Free Formatter](https://www.freeformatter.com/xml-formatter.html) - Formatter for XML, JSON, HTML.
  - [Diff Checker](https://www.diffchecker.com/) - Diff comparison.
  - [CSVJSON](https://csvjson.com/csv2json) - CSV to JSON converter and vice versa.
  - [ChatGPT](https://chatgpt.com/) - Can be used to transform data.
@@ -219,13 +222,12 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [Red Canary Blog](https://redcanary.com/blog) and [Red Canary Blog Threat Detection Category](https://redcanary.com/blog/?topic=threat-detection)
 - [Elastic Security Labs Blog](https://www.elastic.co/security-labs) and [Elastic Security Labs Blog Detection Engineering Category](https://www.elastic.co/security-labs/topics/detection-engineering). Also everything [Samir Bousseaden](https://www.elastic.co/security-labs/author/samir-bousseaden).
 - [SpecterOps Blog](https://specterops.io/blog) and [SpecterOps on Detection series | Jared Atkinson](https://posts.specterops.io/on-detection/home)
-- [Detect.fyi](https://detect.fyi/) - Collection of good detection engineering articles.
-- [Detections.xyz](https://detections.xyz/) - Collection of good detection engineering articles.
 - [Alex Teixeira on Medium](https://ateixei.medium.com/) - Frequently writes about detection engineering topics.
 - [Detection at Scale](https://www.detectionatscale.com/) - Collection of good detection engineering articles.
 
-### Newsletters
-- [Detection Engineering Weekly](https://www.detectionengineering.net/) - A newsletter with weekly detection related online sources.
+### Newsletters & Aggregators
+- [Detection Engineering Weekly | Zack Allen](https://www.detectionengineering.net/) - A newsletter with weekly detection related online sources.
+- [Detect.FYI](https://detect.fyi/) - Collection of good detection engineering articles.
 
 ### Good Reads
 - [Prioritizing Detection Engineering | Ryan McGeehan](https://medium.com/starting-up-security/prioritizing-detection-engineering-b60b46d55051)
@@ -259,16 +261,18 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [On Confidence | Richard Ackroyd](https://medium.com/@rfackroyd/on-confidence-fd5dc954aa77)
 - [Introducing the DRAPE Index: How to measure (in)success in a Threat Detection practice? | Alex Teixeira](https://detect.fyi/introducing-the-drape-index-how-to-measure-in-success-in-a-threat-detection-practice-154fd977f731)
 - [How data science can boost your detection engineering maintenance and keep you from herding sheep | Agapios Tsolakis](https://medium.com/falconforce/how-data-science-can-boost-your-detection-engineering-maintenance-and-keep-you-from-herding-sheep-8713b7220776)
+- [Detection Engineering: Practicing Detection-as-Code Series | Stamatis Chatzimangou](https://blog.nviso.eu/2025/07/08/detection-engineering-practicing-detection-as-code-introduction-part-1/)
 
 ### Books
  - [Automating Security Detection Engineering: A hands-on guide to implementing Detection as Code](https://www.packtpub.com/en-no/product/automating-security-detection-engineering-9781837636419)
  - [Practical Threat Detection Engineering: A hands-on guide to planning, developing, and validating detection capabilities](https://www.packtpub.com/en-sg/product/practical-threat-detection-engineering-9781801076715)
  - [Malware Analysis and Detection Engineering: A Comprehensive Approach to Detect and Analyze Modern Malware](https://link.springer.com/book/10.1007/978-1-4842-6193-4)
+ - [A Dance of Red and Blue: The Art and Science of Detection Engineering](https://www.amazon.com/dp/B0GT1MD1R3)
 
 ### Trainings
 - [XINTRA Attacking and Defending Azure & M365](https://www.xintra.org/courses/1-attacking-and-defending-azure-m365)
 - [Specter Ops Adversary Tactics: Detection](https://specterops.io/training/adversary-tactics-detection/)
-- [FalconForce Advanced Detection Engineering in the Enterprise training](https://falconforce.nl/services/training/advanced-detection-engineering-training/)
+- [FalconForce Advanced Detection Engineering in the Enterprise training](https://falconforce.nl/services/training)
 - [TCM Security Detection Engineering for Beginners](https://academy.tcm-sec.com/p/detection-engineering-for-beginners)
 - [LetsDefend Detection Engineering Path](https://letsdefend.io/detection-engineering)
 - [SANS SEC555: Detection Engineering and SIEM Analytics](https://www.sans.org/cyber-security-courses/detection-engineering-siem-analytics/)
