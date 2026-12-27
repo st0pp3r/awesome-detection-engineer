@@ -19,13 +19,13 @@ Resources are tailored as much as possible to the role of the detection engineer
 - [Labs](#labs) - Labs for detection engineers.
 - [Data Manipulation Online Tools](#data-manipulation-online-tools) - Useful online tools for detection engineer's day-to-day.
 - [Blogs](#blogs) - Blogs that regularly release detection engineering-related content.
-- [Newsletters and Aggregators](#newsletters-and-aggregators) - Newsletters with updates on detection engineering.
+- [Newsletters and Aggregators](#newsletters--aggregators) - Newsletters with updates on detection engineering.
 - [Good Reads](#good-reads) - Noteworthy blog posts related to detection engineering.
 - [Books](#books) - Books on detection engineering.
 - [Trainings](#trainings) - Available trainings focused on detection engineering.
 - [Podcasts](#podcasts) - Podcasts focused on detection engineering.
 - [Videos](#videos) - Videos focused on detection engineering.
-- [Conferences](#Conferences) - Conferences focused on detection engineering.
+- [Conferences](#conferences) - Conferences focused on detection engineering.
 - [Twitter/X](#twitterx) - Relevant Twitter/X accounts.
 - [Other Resource Aggregator Projects](#other-resource-aggregator-projects) - Similar resource aggregator projects.
 
