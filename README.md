@@ -269,6 +269,7 @@ Resources are tailored as much as possible to the role of the detection engineer
  - [Practical Threat Detection Engineering: A hands-on guide to planning, developing, and validating detection capabilities](https://www.packtpub.com/en-sg/product/practical-threat-detection-engineering-9781801076715)
  - [Malware Analysis and Detection Engineering: A Comprehensive Approach to Detect and Analyze Modern Malware](https://link.springer.com/book/10.1007/978-1-4842-6193-4)
  - [A Dance of Red and Blue: The Art and Science of Detection Engineering](https://www.amazon.com/dp/B0GT1MD1R3)
+ - [Practical Threat Hunting: Detection Engineering and Detection-as-Code](https://granthaldenbooks.com/books/detection-engineering) — 24 hands-on builds with a companion repository covering detection contracts, regression tests, tuning and rollback.
 
 ### Trainings
 - [XINTRA Attacking and Defending Azure & M365](https://www.xintra.org/courses/1-attacking-and-defending-azure-m365)
